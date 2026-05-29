@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 460" role="img" aria-label="Abdulaziz Sohibjonov">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a24"/>
+      <stop offset="100%" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9a96e"/>
+      <stop offset="100%" stop-color="#e8c98a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#c9a96e" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c9a96e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="380" height="460" fill="url(#bg)"/>
+  <rect width="380" height="460" fill="url(#glow)"/>
+  <circle cx="190" cy="165" r="88" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="190" cy="165" r="72" fill="rgba(201,169,110,0.08)" stroke="rgba(201,169,110,0.35)" stroke-width="1"/>
+  <text x="190" y="188" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="600" fill="url(#gold)">AS</text>
+  <text x="190" y="320" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#a09880">ABDULAZIZ SOHIBJONOV</text>
+  <line x1="90" y1="340" x2="290" y2="340" stroke="url(#gold)" stroke-width="1" opacity="0.35"/>
+</svg>

@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+artifact-page.html
+artifact-iframe.html
+extracted.jsx
+portfolio-source.jsx
+snippet.txt
+raw-chunks.txt
+extract-artifact.js
+decode-source.js
+build-project.js
